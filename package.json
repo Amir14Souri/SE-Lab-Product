@@ -1,0 +1,23 @@
+{
+  "name": "interval",
+  "private": true,
+  "scripts": {
+    "lint": "eslint app tests",
+    "test": "vitest run tests/components.test.jsx",
+    "build": "next build",
+    "e2e": "playwright test tests/navigation.spec.js --reporter=list"
+  },
+  "dependencies": {
+    "next": "^16.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@testing-library/react": "^16.3.0",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.0",
+    "jsdom": "^26.1.0",
+    "vitest": "^3.2.6"
+  }
+}
