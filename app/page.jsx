@@ -7,7 +7,7 @@ export default function Home() {
       <div className="hero">
         <div>
           <h1>Give one task your next 25 minutes.</h1>
-          <p>Interval is a focus timer that pairs a block of work with a short break.</p>
+          <p>Interval pairs 25 minutes of focused work with a five-minute break.</p>
           <Link className="button" href="/session/">See a sample session</Link>
         </div>
         <div className="dial" aria-label="25 minutes"><span>25:00</span><small>Focus</small></div>
